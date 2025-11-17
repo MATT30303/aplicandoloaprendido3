@@ -1,0 +1,19 @@
+Considera el lenguaje JavaScript acotado al paradigma de programación orientada a objetos basado 
+en prototipos y analízalo en términos de los cuatro componentes de un paradigma mencionados por Kuhn.
+
+
+Generalización simbólica: ¿Cuáles son las reglas escritas del lenguaje?
+
+JavaScript no usa clases de verdad, usa prototipos. O sea, cada objeto hereda de otro objeto, y así se arma la
+cadena de propiedades y métodos. Podés crear un objeto y después otro que “copie” su comportamiento sin
+necesidad de una clase fija. También podés agregar métodos al prototipo y todos los objetos que dependan
+de él los van a tener. En resumen, la idea central es que los objetos salen de otros objetos, no de clases.
+
+
+Creencias de los profesionales: ¿Qué características particulares del lenguaje se
+cree que sean "mejores" que en otros lenguajes?
+
+La mayoría piensa que el sistema de prototipos es más flexible que el de clases tradicionales. Te deja
+modificar objetos y prototipos en cualquier momento y eso acelera el desarrollo. Pero también creen que
+si no tenés cuidado, esa flexibilidad hace que el código se vuelva un quilombo. Muchos aceptan que es
+potente, pero requiere disciplina para no romper todo sin querer.
